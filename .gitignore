@@ -1,0 +1,8 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+
+# Local user data / secrets
+passwords.txt
